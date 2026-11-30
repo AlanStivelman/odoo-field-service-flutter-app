@@ -1,0 +1,15 @@
+# Static analysis for the Field Service app. `flutter analyze` must report no issues.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "lib/l10n/app_localizations*.dart"
+    - build/**
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    avoid_print: true
+    require_trailing_commas: false
+    use_null_aware_elements: false

@@ -1,0 +1,635 @@
+{
+  "@@locale": "en",
+  "appName": "Field Service",
+  "ok": "OK",
+  "cancel": "Cancel",
+  "save": "Save",
+  "close": "Close",
+  "done": "Done",
+  "retry": "Retry",
+  "discard": "Discard",
+  "delete": "Delete",
+  "add": "Add",
+  "edit": "Edit",
+  "yes": "Yes",
+  "no": "No",
+  "back": "Back",
+  "next": "Next",
+  "continueLabel": "Continue",
+  "confirm": "Confirm",
+  "search": "Search",
+  "loading": "Loading…",
+  "none": "None",
+  "optional": "Optional",
+  "required": "Required",
+  "settings": "Settings",
+  "somethingWentWrong": "Something went wrong. Please try again.",
+  "trackingNotificationTitle": "Field Service is sharing your location",
+  "trackingNotificationText": "Your location is shared with your dispatcher while you work.",
+  "channelJobs": "Jobs",
+  "channelArrival": "Arrival",
+  "arrivalNotificationTitle": "You arrived",
+  "arrivalNotificationBody": "You are at {job}. Tap to mark as arrived.",
+  "@arrivalNotificationBody": {
+    "placeholders": {
+      "job": {
+        "type": "String"
+      }
+    }
+  },
+  "arrivalDialogTitle": "You arrived",
+  "arrivalDialogBody": "You are at the location of {job}. What do you want to do?",
+  "@arrivalDialogBody": {
+    "placeholders": {
+      "job": {
+        "type": "String"
+      }
+    }
+  },
+  "markArrived": "Mark as arrived",
+  "startWork": "Start work",
+  "later": "Later",
+  "sessionExpiredNotice": "Your session expired. Sign in again; your pending changes are kept.",
+  "stateDraft": "New",
+  "stateAssigned": "Assigned",
+  "stateEnRoute": "On the way",
+  "stateArrived": "Arrived",
+  "stateInProgress": "In progress",
+  "stateOnHold": "On hold",
+  "stateCompleted": "Completed",
+  "stateCancelled": "Cancelled",
+  "priorityHigh": "High",
+  "priorityUrgent": "Urgent",
+  "myJobs": "My jobs",
+  "tabToday": "Today",
+  "tabUpcoming": "Upcoming",
+  "tabOffers": "Offers",
+  "tabHistory": "History",
+  "searchJobs": "Search jobs, customers, addresses",
+  "newJob": "New job",
+  "newJobPlaceholder": "New job (not synced yet)",
+  "notSyncedYet": "Not synced yet",
+  "noLongerAssigned": "No longer assigned to you",
+  "noLongerAssignedMessage": "The dispatcher took this job away from you. Your pending changes are kept until you discard or send them.",
+  "emptyTodayTitle": "Nothing planned for today",
+  "emptyTodayMessage": "Pull down to refresh. New jobs from your dispatcher appear here.",
+  "emptyUpcomingTitle": "No upcoming jobs",
+  "emptyUpcomingMessage": "Jobs scheduled for later days will be listed here.",
+  "emptyOffersTitle": "No open offers",
+  "emptyOffersMessage": "Jobs you can accept from the pool or near you appear here.",
+  "emptyHistoryTitle": "No completed jobs yet",
+  "emptyHistoryMessage": "Completed jobs of the last days stay here for reference.",
+  "offerNearby": "Near you",
+  "offerPool": "Open to the team",
+  "offerEndsAt": "Offer until {time}",
+  "@offerEndsAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "acceptJob": "Accept job",
+  "waitingForServer": "Waiting for the server…",
+  "offlineRefreshHint": "You are offline. Changes are saved and will be sent when the connection is back.",
+  "today": "Today",
+  "tomorrow": "Tomorrow",
+  "yesterday": "Yesterday",
+  "distanceMeters": "{value} m",
+  "@distanceMeters": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "distanceKilometers": "{value} km",
+  "@distanceKilometers": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "durationMinutes": "{count} min",
+  "@durationMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHours": "{count} h",
+  "@durationHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHoursMinutes": "{hours} h {minutes} min",
+  "@durationHoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "justNow": "just now",
+  "minutesAgo": "{count} min ago",
+  "@minutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "{count} h ago",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysAgo": "{count} d ago",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "online": "Online",
+  "offline": "Offline",
+  "offlinePending": "Offline · {count, plural, =1{1 pending} other{{count} pending}}",
+  "@offlinePending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pendingChanges": "{count, plural, =1{1 to send} other{{count} to send}}",
+  "@pendingChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncing": "Syncing…",
+  "syncFailed": "Sync failed",
+  "syncDone": "Synced",
+  "syncIssuesCount": "{count, plural, =1{1 sync issue} other{{count} sync issues}}",
+  "@syncIssuesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncStatusTitle": "Synchronisation",
+  "connection": "Connection",
+  "waitingToSend": "Waiting to be sent",
+  "lastSync": "Last sync",
+  "never": "Never",
+  "lastError": "Last error",
+  "syncNow": "Sync now",
+  "timerRunning": "Working time · running",
+  "timerPaused": "Paused",
+  "timerWorked": "Worked",
+  "timerPlanned": "Planned",
+  "timerPausedFor": "Paused",
+  "timerKeepsRunning": "The timer keeps running",
+  "runningEstimate": "Running estimate",
+  "customer": "Customer",
+  "contactPerson": "Contact: {name}",
+  "@contactPerson": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "call": "Call",
+  "whatsapp": "WhatsApp",
+  "sms": "SMS",
+  "email": "Email",
+  "cannotOpenLink": "Could not open the app for this action.",
+  "location": "Location",
+  "navigate": "Navigate",
+  "navigateWith": "Navigate with",
+  "noCoordinates": "This job has no map position.",
+  "instructions": "Description & instructions",
+  "checklist": "Checklist",
+  "requiredItem": "Required",
+  "notes": "Notes",
+  "technicianNotes": "Technician notes",
+  "customerFeedback": "Customer feedback",
+  "materials": "Materials",
+  "noMaterials": "No parts used yet",
+  "noMaterialsHint": "Scan a barcode or search the catalog to add parts.",
+  "manage": "Manage",
+  "view": "View",
+  "andMore": "and {count} more",
+  "@andMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "materialsTotal": "Parts total",
+  "photos": "Photos",
+  "noPhotos": "No photos yet",
+  "noPhotosHint": "Take before and after photos as proof of the work.",
+  "signature": "Signature",
+  "noSignature": "Not signed yet",
+  "signatureRequiredHint": "A customer signature is required to complete this job.",
+  "collect": "Collect",
+  "redo": "Redo",
+  "history": "History",
+  "plannedTime": "Planned: {time}",
+  "@plannedTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "statusWillSync": "Status saved on this phone. It will be sent when you are online.",
+  "jobNotFound": "Job not found",
+  "jobNotFoundMessage": "It may have been reassigned or removed.",
+  "backToJobs": "Back to my jobs",
+  "invalidTransition": "This status change is not possible right now.",
+  "completeBlocked": "Complete the missing items first.",
+  "pauseReasonMissing": "Choose a reason (and a note when required).",
+  "actionStartTravel": "Start travel",
+  "actionArrived": "I have arrived",
+  "actionStartWork": "Start work",
+  "actionPause": "Pause",
+  "actionResume": "Resume",
+  "actionComplete": "Complete",
+  "actionRelease": "Hand back",
+  "releaseTitle": "Hand this job back?",
+  "releaseMessage": "The job goes back to your dispatcher and leaves your list.",
+  "releaseConfirm": "Hand back",
+  "pauseTitle": "Pause work",
+  "pauseSubtitle": "Why are you pausing?",
+  "pauseWork": "Pause work",
+  "noteRequired": "Note (required)",
+  "noteOptional": "Note (optional)",
+  "invoiceAndReport": "Invoice & report",
+  "openSettings": "Open settings",
+  "scan": "Scan",
+  "scanPart": "Scan a part",
+  "searchParts": "Search parts",
+  "searchPartsHint": "Name, code or barcode",
+  "noPartsFound": "No parts found",
+  "noPartsFoundHint": "Try another word or scan the barcode. The catalog is refreshed on every sync.",
+  "partAdded": "Added: {name}",
+  "@partAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "partAddedQty": "{name} · quantity {qty}",
+  "@partAddedQty": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "unknownBarcode": "No part with the code {code}.",
+  "@unknownBarcode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "unknownBarcodeOffline": "Unknown part {code}. You are offline: the code cannot be looked up on the server. Search by name instead.",
+  "@unknownBarcodeOffline": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "enterCodeManually": "Enter a code manually",
+  "torch": "Torch",
+  "cameraUnavailable": "The camera is not available. Type the code below or search the catalog.",
+  "billable": "Billable",
+  "consumed": "Consumed",
+  "quantity": "Quantity",
+  "unitPrice": "Unit price",
+  "unit": "unit",
+  "vanStock": "In van: {qty}",
+  "@vanStock": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "vanStockNegative": "Van stock would go negative (in van: {qty})",
+  "@vanStockNegative": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "stockBlocked": "Not enough in the van (available: {qty}).",
+  "@stockBlocked": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "photoBefore": "Before",
+  "photoAfter": "After",
+  "photoOther": "Other",
+  "takePhoto": "Take photo",
+  "chooseFromGallery": "Gallery",
+  "addCaption": "Add a caption",
+  "captionOptional": "Caption (optional)",
+  "photoSaved": "Photo saved. It will upload in the background.",
+  "photoFailed": "The photo could not be saved.",
+  "uploadWaiting": "Waiting to upload",
+  "uploadSending": "Uploading",
+  "uploadDone": "Uploaded",
+  "uploadFailed": "Upload failed",
+  "signHere": "Sign here",
+  "signatureInstruction": "Ask the customer to sign with a finger.",
+  "signerName": "Name of the signer",
+  "signerNameRequired": "Enter the name of the signer.",
+  "signatureEmpty": "Please sign first.",
+  "signatureSaved": "Signature saved.",
+  "saveSignature": "Save signature",
+  "clear": "Clear",
+  "completeJob": "Complete job",
+  "completeBlockedTitle": "Still missing before you can complete",
+  "completeOnlyInProgress": "Start the work first: a job can only be completed while it is in progress.",
+  "readyToComplete": "Everything required is done. You can complete the job.",
+  "reqSignature": "Customer signature",
+  "reqPhotosBefore": "Photos before the work",
+  "reqPhotosAfter": "Photos after the work",
+  "reqChecklist": "Required checklist items",
+  "summary": "Summary",
+  "photosBeforeAfter": "{before} before · {after} after",
+  "@photosBeforeAfter": {
+    "placeholders": {
+      "before": {
+        "type": "int"
+      },
+      "after": {
+        "type": "int"
+      }
+    }
+  },
+  "missing": "Missing",
+  "collected": "Collected",
+  "estimate": "Estimate",
+  "estimateLabor": "Labour",
+  "estimateFees": "Fees",
+  "estimateTotal": "Total",
+  "jobCompleted": "Job completed",
+  "willBeSentWhenOnline": "Will be sent when you are online.",
+  "invoice": "Invoice",
+  "noInvoiceYet": "No invoice yet.",
+  "invoiceNotCreatedYet": "The invoice will be created when you are online.",
+  "createInvoice": "Create invoice",
+  "postInvoice": "Post invoice",
+  "sendToCustomer": "Send to customer",
+  "sendToEmail": "Customer email",
+  "viewPdf": "View PDF",
+  "share": "Share",
+  "serviceReport": "Service report",
+  "viewServiceReport": "View service report",
+  "invoiceDraft": "Draft",
+  "invoicePosted": "Posted",
+  "invoicePaid": "Paid",
+  "invoiceCancelled": "Cancelled",
+  "invoiceSentAt": "Sent {date}",
+  "@invoiceSentAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "invoiceActionCreate": "create invoice",
+  "invoiceActionPost": "post invoice",
+  "invoiceActionSend": "send to customer",
+  "invoiceQueuedList": "Will be done when online: {list}",
+  "@invoiceQueuedList": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "invoiceQueued": "Request sent to the server queue.",
+  "invoiceQueuedOffline": "You are offline. This will be done as soon as you are back online.",
+  "pdfNeedsConnection": "Downloading the PDF needs an internet connection.",
+  "pdfDownloadFailed": "The PDF could not be downloaded.",
+  "cannotOpenPdf": "No app found to open the PDF. Use Share instead.",
+  "newCustomer": "New customer",
+  "existingCustomer": "Existing",
+  "searchCustomer": "Search customer",
+  "customerSearchOffline": "You are offline: add a new customer instead.",
+  "customerRequired": "Choose or add a customer.",
+  "customerName": "Customer name",
+  "phone": "Phone",
+  "street": "Street",
+  "city": "City",
+  "serviceType": "Service type",
+  "serviceTypeRequired": "Choose a service type.",
+  "description": "Description",
+  "useMyLocation": "Use my location",
+  "locationUnavailable": "Your position is not available.",
+  "createJob": "Create job",
+  "jobCreatedLocally": "Job saved. It will be created on the server when you are online.",
+  "invoiceDraftName": "Draft invoice",
+  "loginSubtitle": "Sign in with your technician account",
+  "serverAddress": "Server address",
+  "serverAddressInvalid": "Enter a valid address, e.g. https://odoo.example.com",
+  "loginField": "Email or login",
+  "password": "Password",
+  "signIn": "Sign in",
+  "loginInvalid": "Wrong login or password.",
+  "loginNotTechnician": "This account is not a field service technician.",
+  "loginNetworkError": "Cannot reach the server. Check the address and your connection.",
+  "loginTimeout": "The server did not answer in time. Try again.",
+  "loginServerNotFound": "This address is not a Field Service server.",
+  "settingsGeneral": "General",
+  "settingsSync": "Synchronisation",
+  "settingsData": "Data",
+  "language": "Language",
+  "languageSystem": "Same as phone",
+  "appearance": "Appearance",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "neverSynced": "Not synced yet",
+  "lastSyncAt": "Last sync: {date}",
+  "@lastSyncAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "syncIssues": "Sync issues",
+  "waitingChanges": "{count, plural, =0{Nothing waiting to be sent} =1{1 change waiting to be sent} other{{count} changes waiting to be sent}}",
+  "@waitingChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tracking": "Location tracking",
+  "trackingDiagnostics": "Tracking diagnostics",
+  "trackingModeOff": "Off",
+  "trackingModeOnJob": "Only while on a job",
+  "trackingModeOnShift": "During work hours",
+  "clearLocalData": "Clear local data",
+  "clearLocalDataHint": "Removes jobs, photos and the catalog stored on this phone",
+  "clearLocalDataConfirm": "All data stored on this phone will be deleted and downloaded again. Continue?",
+  "clearLocalDataBlocked": "{count, plural, =1{1 change has not been sent to the server yet.} other{{count} changes have not been sent to the server yet.}} Clearing now deletes them for good.",
+  "@clearLocalDataBlocked": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearAnyway": "Delete anyway",
+  "localDataCleared": "Local data cleared.",
+  "debugSection": "Developer",
+  "simulateOffline": "Simulate offline",
+  "simulateOfflineHint": "Debug builds only: every request fails like a lost connection",
+  "about": "About",
+  "appVersion": "App version",
+  "server": "Server",
+  "openSourceLicenses": "Open source licences",
+  "signOut": "Sign out",
+  "signOutConfirm": "Sign out and remove the data stored on this phone?",
+  "signOutPendingWarning": "{count, plural, =1{1 change has not been sent yet.} other{{count} changes have not been sent yet.}} Signing out deletes them. Sync first if you can.",
+  "@signOutPendingWarning": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "signOutAnyway": "Sign out anyway",
+  "noSyncIssues": "No sync issues",
+  "noSyncIssuesMessage": "Everything you did on this phone was accepted by the server.",
+  "syncIssuesIntro": "The server did not accept these changes. Retry them, or discard them to get the server version back.",
+  "statusRejected": "Rejected",
+  "statusConflict": "Conflict",
+  "issueRecorded": "Done on the phone at {date}",
+  "@issueRecorded": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "opTransition": "Status change",
+  "opClaim": "Accept job",
+  "opDecline": "Decline job",
+  "opMaterial": "Part",
+  "opPhoto": "Photo",
+  "opSignature": "Signature",
+  "opNotes": "Notes",
+  "opChecklist": "Checklist item",
+  "opOrderCreate": "New job",
+  "opInvoice": "Invoice",
+  "codeNotAssigned": "The job is not assigned to you any more.",
+  "codeOrderClosed": "The job is already closed.",
+  "codeInvalidTransition": "This status change is not allowed from the current status.",
+  "codeMissingRequirement": "Required items are missing.",
+  "codeAlreadyTaken": "Another technician took this job.",
+  "codeNotAllowed": "Not allowed.",
+  "codeNotFound": "Not found on the server.",
+  "codeInsufficientStock": "Not enough stock.",
+  "codeInvalidPayload": "The server could not read this change.",
+  "codeTooManyAttempts": "Failed too many times.",
+  "noticeAlreadyTaken": "Another technician has already taken this job.",
+  "noticeOrderCreated": "Your new job was created on the server.",
+  "noticeOrderRemoved": "A job was removed from your list by the dispatcher.",
+  "noticeSyncIssue": "The server did not accept a change. See Settings > Sync issues.",
+  "trackingStatus": "Tracking",
+  "trackingRunning": "Tracking is running",
+  "trackingStopped": "Tracking is not running",
+  "trackingRecording": "Points are stored and sent to your dispatcher",
+  "trackingGeofenceOnly": "Only used to detect your arrival at the job",
+  "trackingIdleOff": "Tracking is switched off by your company.",
+  "trackingIdleOutsideHours": "Outside of work hours.",
+  "trackingIdleNoJob": "Starts when you start travelling to a job.",
+  "trackingIdleNoPermission": "Location permission is missing.",
+  "trackingIdleServiceOff": "Location services are switched off on the phone.",
+  "trackingIdleSignedOut": "Sign in to start.",
+  "trackingMode": "Mode",
+  "workHours": "Work hours",
+  "trackingIntervals": "Interval (moving / still)",
+  "trackingIntervalsValue": "{moving} s / {idle} s",
+  "@trackingIntervalsValue": {
+    "placeholders": {
+      "moving": {
+        "type": "int"
+      },
+      "idle": {
+        "type": "int"
+      }
+    }
+  },
+  "locationPermission": "Location permission",
+  "accessAlways": "Always",
+  "accessWhileInUse": "While using the app",
+  "accessDenied": "Denied",
+  "accessDeniedForever": "Denied (change in phone settings)",
+  "accessServiceDisabled": "Location services off",
+  "accessNotDetermined": "Not asked yet",
+  "battery": "Battery",
+  "lowBatteryMode": "low battery mode",
+  "lastFix": "Last position",
+  "lastPointStored": "Last point stored",
+  "pointsQueued": "Points waiting to be sent",
+  "lastSend": "Last upload",
+  "sendNow": "Send now",
+  "trackingSent": "{count, plural, =0{Nothing to send} =1{1 point sent} other{{count} points sent}}",
+  "@trackingSent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "enableLocation": "Allow location access",
+  "privacy": "Privacy",
+  "locationRationaleTitle": "Share your location while you work",
+  "locationRationaleBody": "Field Service uses your location so your dispatcher can plan jobs and so the app can notice when you arrive at a customer.",
+  "locationReasonNavigate": "Directions and distance to every job",
+  "locationReasonArrival": "Automatic arrival detection, even without internet",
+  "locationReasonDispatch": "Jobs near you and live dispatching",
+  "locationAlwaysHint": "For tracking in the background choose “Always” when the phone asks.",
+  "allowLocation": "Allow location",
+  "notNow": "Not now",
+  "locationDeniedMessage": "Location was not allowed. You can change this later in Settings.",
+  "locationBlocked": "Location is blocked for this app. Open the phone settings to allow it."
+}

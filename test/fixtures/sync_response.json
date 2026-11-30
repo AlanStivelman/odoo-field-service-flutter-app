@@ -1,0 +1,1446 @@
+{
+ "server_time": "2026-10-25T20:17:36Z",
+ "cursor": "2026-10-25T20:17:34Z",
+ "results": [],
+ "orders": [
+  {
+   "id": 1,
+   "name": "FS/2026/00001",
+   "state": "completed",
+   "state_label": "Completed",
+   "priority": 1,
+   "service_type": {
+    "id": 1,
+    "name": "Repair",
+    "color": "#2563eb"
+   },
+   "customer": {
+    "id": 10,
+    "name": "Al Noor Dental Clinic",
+    "phone": "+971 4 866 1791",
+    "mobile": "",
+    "email": "reception@alnoor.example"
+   },
+   "contact_name": "Dr. Lama",
+   "contact_phone": "+971 50 555 0111",
+   "address": {
+    "text": "Bay Avenue, Shop 3, Dubai, Business Bay, United Arab Emirates",
+    "street": "Bay Avenue, Shop 3",
+    "street2": "",
+    "city": "Dubai",
+    "zip": "Business Bay",
+    "state": "",
+    "country": "United Arab Emirates"
+   },
+   "latitude": 25.185,
+   "longitude": 55.27,
+   "geofence_radius_m": 150,
+   "description": "The split unit in the waiting room is not cooling and drips water. Patients are waiting, please come before 10.",
+   "instructions": "",
+   "scheduled_start": "2026-10-25T15:16:55Z",
+   "scheduled_end": "2026-10-25T16:46:55Z",
+   "planned_minutes": 90,
+   "assigned_to": {
+    "id": 6,
+    "name": "Sara Haddad"
+   },
+   "team": "Dubai North",
+   "assignment_mode": "direct",
+   "offered_until": null,
+   "timer": {
+    "running": false,
+    "worked_seconds": 3660,
+    "running_since": null
+   },
+   "technician_notes": "Replaced the run capacitor and cleaned the drain line. Checked the gas pressure, topped up 0.3 kg. Cooling normally.",
+   "customer_feedback": "",
+   "travel_km": 18.4,
+   "checklist": [
+    {
+     "id": 1,
+     "name": "Fault confirmed with the customer",
+     "required": false,
+     "done": true,
+     "note": ""
+    },
+    {
+     "id": 2,
+     "name": "Power / supply isolated before the work",
+     "required": true,
+     "done": true,
+     "note": ""
+    },
+    {
+     "id": 3,
+     "name": "Repair done and tested",
+     "required": true,
+     "done": true,
+     "note": ""
+    },
+    {
+     "id": 4,
+     "name": "Site cleaned",
+     "required": false,
+     "done": true,
+     "note": ""
+    },
+    {
+     "id": 5,
+     "name": "Customer shown the result",
+     "required": false,
+     "done": true,
+     "note": ""
+    }
+   ],
+   "invoice": {
+    "id": 1,
+    "name": "INV/2026/00001",
+    "state": "posted",
+    "amount_total": 276.33,
+    "currency": "USD",
+    "sent_at": null,
+    "pdf_url": "/api/fsm/v1/orders/1/invoice.pdf"
+   },
+   "estimate": {
+    "labor_minutes": 61,
+    "billable_minutes": 75,
+    "labor_amount": 106.25,
+    "materials_amount": 115.0,
+    "fees_amount": 55.08,
+    "total": 276.33,
+    "currency": "USD"
+   },
+   "required": {
+    "signature": true,
+    "photos_before": false,
+    "photos_after": false,
+    "checklist": true
+   },
+   "updated_at": "2026-10-25T20:17:01Z",
+   "time_logs": [
+    {
+     "uuid": "",
+     "id": 1,
+     "kind": "work",
+     "started_at": "2026-10-25T15:18:55Z",
+     "ended_at": "2026-10-25T15:56:55Z",
+     "seconds": 2280,
+     "reason": null
+    },
+    {
+     "uuid": "",
+     "id": 2,
+     "kind": "pause",
+     "started_at": "2026-10-25T15:56:55Z",
+     "ended_at": "2026-10-25T16:21:55Z",
+     "seconds": 1500,
+     "reason": "Waiting for parts"
+    },
+    {
+     "uuid": "",
+     "id": 3,
+     "kind": "work",
+     "started_at": "2026-10-25T16:21:55Z",
+     "ended_at": "2026-10-25T16:44:55Z",
+     "seconds": 1380,
+     "reason": null
+    }
+   ],
+   "events": [
+    {
+     "uuid": "",
+     "from": "draft",
+     "to": "assigned",
+     "at": "2026-10-25T13:36:55Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "web",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "assigned",
+     "to": "en_route",
+     "at": "2026-10-25T14:46:55Z",
+     "latitude": 25.1394,
+     "longitude": 55.23,
+     "accuracy": 0.0,
+     "source": "mobile",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "en_route",
+     "to": "arrived",
+     "at": "2026-10-25T15:16:55Z",
+     "latitude": 25.185,
+     "longitude": 55.2701,
+     "accuracy": 0.0,
+     "source": "mobile",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "arrived",
+     "to": "in_progress",
+     "at": "2026-10-25T15:18:55Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "mobile",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "in_progress",
+     "to": "on_hold",
+     "at": "2026-10-25T15:56:55Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "mobile",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "on_hold",
+     "to": "in_progress",
+     "at": "2026-10-25T16:21:55Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "mobile",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "in_progress",
+     "to": "completed",
+     "at": "2026-10-25T16:44:55Z",
+     "latitude": 25.185,
+     "longitude": 55.27,
+     "accuracy": 0.0,
+     "source": "mobile",
+     "by": "Sara Haddad"
+    }
+   ],
+   "materials": [
+    {
+     "uuid": "",
+     "id": 1,
+     "product_id": 5,
+     "name": "[HV-CAP-35] Run capacitor 35 \u00b5F",
+     "default_code": "HV-CAP-35",
+     "barcode": "6291003000028",
+     "qty": 1.0,
+     "uom": "Units",
+     "unit_price": 24.0,
+     "billable": true,
+     "subtotal": 24.0,
+     "note": "",
+     "consumed": true
+    },
+    {
+     "uuid": "",
+     "id": 2,
+     "product_id": 4,
+     "name": "[HV-FLT-2025] HVAC air filter 20x25",
+     "default_code": "HV-FLT-2025",
+     "barcode": "6291003000011",
+     "qty": 2.0,
+     "uom": "Units",
+     "unit_price": 18.0,
+     "billable": true,
+     "subtotal": 36.0,
+     "note": "",
+     "consumed": true
+    },
+    {
+     "uuid": "",
+     "id": 3,
+     "product_id": 7,
+     "name": "[HV-R410A] Refrigerant R410A 1 kg",
+     "default_code": "HV-R410A",
+     "barcode": "6291003000042",
+     "qty": 1.0,
+     "uom": "Units",
+     "unit_price": 55.0,
+     "billable": true,
+     "subtotal": 55.0,
+     "note": "",
+     "consumed": true
+    }
+   ],
+   "photos": [
+    {
+     "uuid": "",
+     "id": 1,
+     "kind": "before",
+     "caption": "Indoor unit, water leak",
+     "taken_at": "2026-10-25T15:19:55Z",
+     "thumb_url": "/api/fsm/v1/photos/1?size=thumb",
+     "url": "/api/fsm/v1/photos/1"
+    },
+    {
+     "uuid": "",
+     "id": 2,
+     "kind": "after",
+     "caption": "Unit running at 21 \u00b0C",
+     "taken_at": "2026-10-25T16:41:55Z",
+     "thumb_url": "/api/fsm/v1/photos/2?size=thumb",
+     "url": "/api/fsm/v1/photos/2"
+    }
+   ],
+   "signature": {
+    "signer_name": "Dr. Lama",
+    "signed_at": "2026-10-25T16:42:55Z",
+    "url": "/api/fsm/v1/orders/1/signature"
+   }
+  },
+  {
+   "id": 2,
+   "name": "FS/2026/00002",
+   "state": "in_progress",
+   "state_label": "In progress",
+   "priority": 0,
+   "service_type": {
+    "id": 3,
+    "name": "Preventive maintenance",
+    "color": "#7c3aed"
+   },
+   "customer": {
+    "id": 13,
+    "name": "Creek Side Caf\u00e9",
+    "phone": "+971 4 796 1950",
+    "mobile": "",
+    "email": "manager@creekside.example"
+   },
+   "contact_name": "Karim (manager)",
+   "contact_phone": "+971 50 555 0122",
+   "address": {
+    "text": "Al Seef Road, Dubai, Dubai Creek, United Arab Emirates",
+    "street": "Al Seef Road",
+    "street2": "",
+    "city": "Dubai",
+    "zip": "Dubai Creek",
+    "state": "",
+    "country": "United Arab Emirates"
+   },
+   "latitude": 25.2285,
+   "longitude": 55.33,
+   "geofence_radius_m": 150,
+   "description": "Quarterly maintenance of the two cold-room compressors and the kitchen extraction fan.",
+   "instructions": "",
+   "scheduled_start": "2026-10-25T19:16:55Z",
+   "scheduled_end": "2026-10-25T20:16:55Z",
+   "planned_minutes": 60,
+   "assigned_to": {
+    "id": 6,
+    "name": "Sara Haddad"
+   },
+   "team": "Dubai North",
+   "assignment_mode": "direct",
+   "offered_until": null,
+   "timer": {
+    "running": true,
+    "worked_seconds": 6041,
+    "running_since": "2026-10-25T19:21:55Z"
+   },
+   "technician_notes": "",
+   "customer_feedback": "",
+   "travel_km": 0.0,
+   "checklist": [
+    {
+     "id": 6,
+     "name": "Visual inspection",
+     "required": false,
+     "done": true,
+     "note": ""
+    },
+    {
+     "id": 7,
+     "name": "Cleaning and lubrication",
+     "required": true,
+     "done": true,
+     "note": ""
+    },
+    {
+     "id": 8,
+     "name": "Wear parts checked or replaced",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 9,
+     "name": "Readings within limits",
+     "required": true,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 10,
+     "name": "Next visit recommended",
+     "required": false,
+     "done": false,
+     "note": ""
+    }
+   ],
+   "invoice": null,
+   "estimate": {
+    "labor_minutes": 100,
+    "billable_minutes": 45,
+    "labor_amount": 183.75,
+    "materials_amount": 42.5,
+    "fees_amount": 45.0,
+    "total": 271.25,
+    "currency": "USD"
+   },
+   "required": {
+    "signature": true,
+    "photos_before": false,
+    "photos_after": false,
+    "checklist": true
+   },
+   "updated_at": "2026-10-25T20:17:01Z",
+   "time_logs": [
+    {
+     "uuid": "",
+     "id": 4,
+     "kind": "work",
+     "started_at": "2026-10-25T18:21:55Z",
+     "ended_at": "2026-10-25T19:06:55Z",
+     "seconds": 2700,
+     "reason": null
+    },
+    {
+     "uuid": "",
+     "id": 5,
+     "kind": "pause",
+     "started_at": "2026-10-25T19:06:55Z",
+     "ended_at": "2026-10-25T19:21:55Z",
+     "seconds": 900,
+     "reason": "Break"
+    },
+    {
+     "uuid": "",
+     "id": 6,
+     "kind": "work",
+     "started_at": "2026-10-25T19:21:55Z",
+     "ended_at": null,
+     "seconds": 0,
+     "reason": null
+    }
+   ],
+   "events": [
+    {
+     "uuid": "",
+     "from": "draft",
+     "to": "assigned",
+     "at": "2026-10-25T16:56:55Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "web",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "assigned",
+     "to": "en_route",
+     "at": "2026-10-25T17:46:55Z",
+     "latitude": 25.185,
+     "longitude": 55.27,
+     "accuracy": 0.0,
+     "source": "mobile",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "en_route",
+     "to": "arrived",
+     "at": "2026-10-25T18:18:55Z",
+     "latitude": 25.2286,
+     "longitude": 55.3301,
+     "accuracy": 0.0,
+     "source": "mobile",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "arrived",
+     "to": "in_progress",
+     "at": "2026-10-25T18:21:55Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "mobile",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "in_progress",
+     "to": "on_hold",
+     "at": "2026-10-25T19:06:55Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "mobile",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "on_hold",
+     "to": "in_progress",
+     "at": "2026-10-25T19:21:55Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "mobile",
+     "by": "Sara Haddad"
+    }
+   ],
+   "materials": [
+    {
+     "uuid": "",
+     "id": 4,
+     "product_id": 4,
+     "name": "[HV-FLT-2025] HVAC air filter 20x25",
+     "default_code": "HV-FLT-2025",
+     "barcode": "6291003000011",
+     "qty": 2.0,
+     "uom": "Units",
+     "unit_price": 18.0,
+     "billable": true,
+     "subtotal": 36.0,
+     "note": "",
+     "consumed": false
+    },
+    {
+     "uuid": "",
+     "id": 5,
+     "product_id": 17,
+     "name": "[GN-SIL] Silicone sealant",
+     "default_code": "GN-SIL",
+     "barcode": "6291003000141",
+     "qty": 1.0,
+     "uom": "Units",
+     "unit_price": 6.5,
+     "billable": true,
+     "subtotal": 6.5,
+     "note": "",
+     "consumed": false
+    }
+   ],
+   "photos": [
+    {
+     "uuid": "",
+     "id": 3,
+     "kind": "before",
+     "caption": "Compressor bay",
+     "taken_at": "2026-10-25T18:24:55Z",
+     "thumb_url": "/api/fsm/v1/photos/3?size=thumb",
+     "url": "/api/fsm/v1/photos/3"
+    }
+   ],
+   "signature": null
+  },
+  {
+   "id": 3,
+   "name": "FS/2026/00003",
+   "state": "assigned",
+   "state_label": "Assigned",
+   "priority": 0,
+   "service_type": {
+    "id": 2,
+    "name": "Installation",
+    "color": "#059669"
+   },
+   "customer": {
+    "id": 12,
+    "name": "Marina Heights Apt 2203",
+    "phone": "+971 4 296 6991",
+    "mobile": "",
+    "email": "jonas.berg@example.com"
+   },
+   "contact_name": "Jonas Berg",
+   "contact_phone": "+971 55 555 0133",
+   "address": {
+    "text": "Marina Walk, Dubai, Dubai Marina, United Arab Emirates",
+    "street": "Marina Walk",
+    "street2": "",
+    "city": "Dubai",
+    "zip": "Dubai Marina",
+    "state": "",
+    "country": "United Arab Emirates"
+   },
+   "latitude": 25.0805,
+   "longitude": 55.1403,
+   "geofence_radius_m": 150,
+   "description": "Install a new wall thermostat and two LED panels in the living room. The tenant is at home after 4 pm.",
+   "instructions": "",
+   "scheduled_start": "2026-10-25T22:46:55Z",
+   "scheduled_end": "2026-10-26T01:46:55Z",
+   "planned_minutes": 180,
+   "assigned_to": {
+    "id": 6,
+    "name": "Sara Haddad"
+   },
+   "team": "Dubai North",
+   "assignment_mode": "direct",
+   "offered_until": null,
+   "timer": {
+    "running": false,
+    "worked_seconds": 0,
+    "running_since": null
+   },
+   "technician_notes": "",
+   "customer_feedback": "",
+   "travel_km": 0.0,
+   "checklist": [
+    {
+     "id": 11,
+     "name": "Site checked, nothing blocks the installation",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 12,
+     "name": "Equipment installed",
+     "required": true,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 13,
+     "name": "Equipment tested and working",
+     "required": true,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 14,
+     "name": "Serial numbers recorded",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 15,
+     "name": "Customer trained",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 16,
+     "name": "Packaging removed",
+     "required": false,
+     "done": false,
+     "note": ""
+    }
+   ],
+   "invoice": null,
+   "estimate": {
+    "labor_minutes": 0,
+    "billable_minutes": 0,
+    "labor_amount": 0.0,
+    "materials_amount": 0,
+    "fees_amount": 45.0,
+    "total": 45.0,
+    "currency": "USD"
+   },
+   "required": {
+    "signature": true,
+    "photos_before": false,
+    "photos_after": true,
+    "checklist": true
+   },
+   "updated_at": "2026-10-25T20:17:01Z",
+   "time_logs": [],
+   "events": [
+    {
+     "uuid": "",
+     "from": "draft",
+     "to": "assigned",
+     "at": "2026-10-25T19:46:55Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "web",
+     "by": "Sara Haddad"
+    }
+   ],
+   "materials": [],
+   "photos": [],
+   "signature": null
+  },
+  {
+   "id": 12,
+   "name": "FS/2026/00012",
+   "state": "cancelled",
+   "state_label": "Cancelled",
+   "priority": 0,
+   "service_type": {
+    "id": 1,
+    "name": "Repair",
+    "color": "#2563eb"
+   },
+   "customer": {
+    "id": 11,
+    "name": "Villa 14, Frond K",
+    "phone": "+971 4 274 9779",
+    "mobile": "",
+    "email": "n.alfaris@example.com"
+   },
+   "contact_name": "",
+   "contact_phone": "",
+   "address": {
+    "text": "Palm Jumeirah, Dubai, Palm Jumeirah, United Arab Emirates",
+    "street": "Palm Jumeirah",
+    "street2": "",
+    "city": "Dubai",
+    "zip": "Palm Jumeirah",
+    "state": "",
+    "country": "United Arab Emirates"
+   },
+   "latitude": 25.1124,
+   "longitude": 55.139,
+   "geofence_radius_m": 150,
+   "description": "Customer called to cancel.",
+   "instructions": "",
+   "scheduled_start": "2026-10-26T02:16:55Z",
+   "scheduled_end": "2026-10-26T03:46:55Z",
+   "planned_minutes": 90,
+   "assigned_to": {
+    "id": 6,
+    "name": "Sara Haddad"
+   },
+   "team": "Dubai North",
+   "assignment_mode": "direct",
+   "offered_until": null,
+   "timer": {
+    "running": false,
+    "worked_seconds": 0,
+    "running_since": null
+   },
+   "technician_notes": "",
+   "customer_feedback": "",
+   "travel_km": 0.0,
+   "checklist": [
+    {
+     "id": 57,
+     "name": "Fault confirmed with the customer",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 58,
+     "name": "Power / supply isolated before the work",
+     "required": true,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 59,
+     "name": "Repair done and tested",
+     "required": true,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 60,
+     "name": "Site cleaned",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 61,
+     "name": "Customer shown the result",
+     "required": false,
+     "done": false,
+     "note": ""
+    }
+   ],
+   "invoice": null,
+   "estimate": {
+    "labor_minutes": 0,
+    "billable_minutes": 0,
+    "labor_amount": 0.0,
+    "materials_amount": 0,
+    "fees_amount": 45.0,
+    "total": 45.0,
+    "currency": "USD"
+   },
+   "required": {
+    "signature": true,
+    "photos_before": false,
+    "photos_after": false,
+    "checklist": true
+   },
+   "updated_at": "2026-10-25T20:17:04Z",
+   "time_logs": [],
+   "events": [
+    {
+     "uuid": "",
+     "from": "draft",
+     "to": "assigned",
+     "at": "2026-10-25T10:16:55Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "web",
+     "by": "Sara Haddad"
+    },
+    {
+     "uuid": "",
+     "from": "assigned",
+     "to": "cancelled",
+     "at": "2026-10-25T20:17:04Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "web",
+     "by": "OdooBot"
+    }
+   ],
+   "materials": [],
+   "photos": [],
+   "signature": null
+  },
+  {
+   "id": 4,
+   "name": "FS/2026/00004",
+   "state": "assigned",
+   "state_label": "Assigned",
+   "priority": 0,
+   "service_type": {
+    "id": 4,
+    "name": "Inspection / survey",
+    "color": "#0891b2"
+   },
+   "customer": {
+    "id": 11,
+    "name": "Villa 14, Frond K",
+    "phone": "+971 4 274 9779",
+    "mobile": "",
+    "email": "n.alfaris@example.com"
+   },
+   "contact_name": "Mrs. Al Faris",
+   "contact_phone": "+971 55 555 0144",
+   "address": {
+    "text": "Palm Jumeirah, Dubai, Palm Jumeirah, United Arab Emirates",
+    "street": "Palm Jumeirah",
+    "street2": "",
+    "city": "Dubai",
+    "zip": "Palm Jumeirah",
+    "state": "",
+    "country": "United Arab Emirates"
+   },
+   "latitude": 25.1124,
+   "longitude": 55.139,
+   "geofence_radius_m": 150,
+   "description": "Pre-sale inspection of the air conditioning system (4 units). Report with photos required.",
+   "instructions": "",
+   "scheduled_start": "2026-10-26T16:16:55Z",
+   "scheduled_end": "2026-10-26T17:01:55Z",
+   "planned_minutes": 45,
+   "assigned_to": {
+    "id": 6,
+    "name": "Sara Haddad"
+   },
+   "team": "Dubai North",
+   "assignment_mode": "direct",
+   "offered_until": null,
+   "timer": {
+    "running": false,
+    "worked_seconds": 0,
+    "running_since": null
+   },
+   "technician_notes": "",
+   "customer_feedback": "",
+   "travel_km": 0.0,
+   "checklist": [
+    {
+     "id": 17,
+     "name": "Access and safety checked",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 18,
+     "name": "Measurements and notes taken",
+     "required": true,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 19,
+     "name": "Photos taken",
+     "required": true,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 20,
+     "name": "Findings explained to the customer",
+     "required": false,
+     "done": false,
+     "note": ""
+    }
+   ],
+   "invoice": null,
+   "estimate": {
+    "labor_minutes": 0,
+    "billable_minutes": 0,
+    "labor_amount": 60.0,
+    "materials_amount": 0,
+    "fees_amount": 45.0,
+    "total": 105.0,
+    "currency": "USD"
+   },
+   "required": {
+    "signature": true,
+    "photos_before": true,
+    "photos_after": false,
+    "checklist": true
+   },
+   "updated_at": "2026-10-25T20:17:01Z",
+   "time_logs": [],
+   "events": [
+    {
+     "uuid": "",
+     "from": "draft",
+     "to": "assigned",
+     "at": "2026-10-25T19:56:55Z",
+     "latitude": 0.0,
+     "longitude": 0.0,
+     "accuracy": 0.0,
+     "source": "web",
+     "by": "Sara Haddad"
+    }
+   ],
+   "materials": [],
+   "photos": [],
+   "signature": null
+  }
+ ],
+ "removed_order_ids": [],
+ "offers": [
+  {
+   "id": 11,
+   "name": "FS/2026/00011",
+   "state": "draft",
+   "state_label": "New",
+   "priority": 2,
+   "service_type": {
+    "id": 5,
+    "name": "Emergency callout",
+    "color": "#dc2626"
+   },
+   "customer": {
+    "id": 15,
+    "name": "Sunrise Bakery",
+    "phone": "+971 4 238 2408",
+    "mobile": "",
+    "email": "owner@sunrisebakery.example"
+   },
+   "contact_name": "",
+   "contact_phone": "",
+   "address": {
+    "text": "Al Barsha 1, Street 12, Dubai, Al Barsha, United Arab Emirates",
+    "street": "Al Barsha 1, Street 12",
+    "street2": "",
+    "city": "Dubai",
+    "zip": "Al Barsha",
+    "state": "",
+    "country": "United Arab Emirates"
+   },
+   "latitude": 25.1129,
+   "longitude": 55.2,
+   "geofence_radius_m": 150,
+   "description": "Walk-in freezer stopped. Food is at risk.",
+   "instructions": "",
+   "scheduled_start": "2026-10-25T20:16:55Z",
+   "scheduled_end": "2026-10-25T21:16:55Z",
+   "planned_minutes": 60,
+   "assigned_to": null,
+   "team": "",
+   "assignment_mode": "nearby",
+   "offered_until": "2026-10-25T20:27:04Z",
+   "timer": {
+    "running": false,
+    "worked_seconds": 0,
+    "running_since": null
+   },
+   "technician_notes": "",
+   "customer_feedback": "",
+   "travel_km": 0.0,
+   "checklist": [
+    {
+     "id": 52,
+     "name": "Fault confirmed with the customer",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 53,
+     "name": "Power / supply isolated before the work",
+     "required": true,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 54,
+     "name": "Repair done and tested",
+     "required": true,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 55,
+     "name": "Site cleaned",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 56,
+     "name": "Customer shown the result",
+     "required": false,
+     "done": false,
+     "note": ""
+    }
+   ],
+   "invoice": null,
+   "estimate": {
+    "labor_minutes": 0,
+    "billable_minutes": 0,
+    "labor_amount": 0.0,
+    "materials_amount": 0,
+    "fees_amount": 50.0,
+    "total": 50.0,
+    "currency": "USD"
+   },
+   "required": {
+    "signature": true,
+    "photos_before": false,
+    "photos_after": false,
+    "checklist": true
+   },
+   "updated_at": "2026-10-25T20:17:04Z",
+   "distance_km": 11.98
+  },
+  {
+   "id": 10,
+   "name": "FS/2026/00010",
+   "state": "draft",
+   "state_label": "New",
+   "priority": 0,
+   "service_type": {
+    "id": 2,
+    "name": "Installation",
+    "color": "#059669"
+   },
+   "customer": {
+    "id": 16,
+    "name": "Green Valley School",
+    "phone": "+971 4 644 7851",
+    "mobile": "",
+    "email": "facilities@greenvalley.example"
+   },
+   "contact_name": "",
+   "contact_phone": "",
+   "address": {
+    "text": "Al Quoz 3, Dubai, Al Quoz, United Arab Emirates",
+    "street": "Al Quoz 3",
+    "street2": "",
+    "city": "Dubai",
+    "zip": "Al Quoz",
+    "state": "",
+    "country": "United Arab Emirates"
+   },
+   "latitude": 25.1394,
+   "longitude": 55.23,
+   "geofence_radius_m": 150,
+   "description": "Install 12 LED panels in the new classroom block (job open to the whole team, first to accept).",
+   "instructions": "",
+   "scheduled_start": "2026-10-26T20:16:55Z",
+   "scheduled_end": "2026-10-26T23:16:55Z",
+   "planned_minutes": 180,
+   "assigned_to": null,
+   "team": "Dubai North",
+   "assignment_mode": "pool",
+   "offered_until": "2026-10-25T20:27:04Z",
+   "timer": {
+    "running": false,
+    "worked_seconds": 0,
+    "running_since": null
+   },
+   "technician_notes": "",
+   "customer_feedback": "",
+   "travel_km": 0.0,
+   "checklist": [
+    {
+     "id": 46,
+     "name": "Site checked, nothing blocks the installation",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 47,
+     "name": "Equipment installed",
+     "required": true,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 48,
+     "name": "Equipment tested and working",
+     "required": true,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 49,
+     "name": "Serial numbers recorded",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 50,
+     "name": "Customer trained",
+     "required": false,
+     "done": false,
+     "note": ""
+    },
+    {
+     "id": 51,
+     "name": "Packaging removed",
+     "required": false,
+     "done": false,
+     "note": ""
+    }
+   ],
+   "invoice": null,
+   "estimate": {
+    "labor_minutes": 0,
+    "billable_minutes": 0,
+    "labor_amount": 0.0,
+    "materials_amount": 0,
+    "fees_amount": 45.0,
+    "total": 45.0,
+    "currency": "USD"
+   },
+   "required": {
+    "signature": true,
+    "photos_before": false,
+    "photos_after": true,
+    "checklist": true
+   },
+   "updated_at": "2026-10-25T20:17:04Z",
+   "distance_km": 7.85
+  }
+ ],
+ "van_stock": [
+  {
+   "product_id": 4,
+   "qty": 10.0
+  },
+  {
+   "product_id": 5,
+   "qty": 5.0
+  },
+  {
+   "product_id": 6,
+   "qty": 3.0
+  },
+  {
+   "product_id": 7,
+   "qty": 3.0
+  },
+  {
+   "product_id": 11,
+   "qty": 8.0
+  },
+  {
+   "product_id": 12,
+   "qty": 4.0
+  },
+  {
+   "product_id": 17,
+   "qty": 6.0
+  }
+ ],
+ "catalog": {
+  "products": [
+   {
+    "id": 1,
+    "name": "Field service labor (hour)",
+    "default_code": "FSM-LABOR",
+    "barcode": "",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 85.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 0.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 2,
+    "name": "Callout fee",
+    "default_code": "FSM-CALLOUT",
+    "barcode": "",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 45.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 0.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 3,
+    "name": "Travel (per km)",
+    "default_code": "FSM-TRAVEL",
+    "barcode": "",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 1.2,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 0.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 4,
+    "name": "HVAC air filter 20x25",
+    "default_code": "HV-FLT-2025",
+    "barcode": "6291003000011",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 18.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 10.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 5,
+    "name": "Run capacitor 35 \u00b5F",
+    "default_code": "HV-CAP-35",
+    "barcode": "6291003000028",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 24.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 5.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 6,
+    "name": "Digital thermostat",
+    "default_code": "HV-THM-D1",
+    "barcode": "6291003000035",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 69.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 3.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 7,
+    "name": "Refrigerant R410A 1 kg",
+    "default_code": "HV-R410A",
+    "barcode": "6291003000042",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 55.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 3.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 8,
+    "name": "Copper pipe 15 mm (3 m)",
+    "default_code": "PL-CU-15",
+    "barcode": "6291003000059",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 32.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 0.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 9,
+    "name": "Brass ball valve 1/2\"",
+    "default_code": "PL-BV-12",
+    "barcode": "6291003000066",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 11.5,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 0.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 10,
+    "name": "PTFE tape",
+    "default_code": "PL-PTFE",
+    "barcode": "6291003000073",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 1.8,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 0.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 11,
+    "name": "Circuit breaker 20 A",
+    "default_code": "EL-CB-20",
+    "barcode": "6291003000080",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 14.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 8.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 12,
+    "name": "LED panel 60x60",
+    "default_code": "EL-LED-60",
+    "barcode": "6291003000097",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 38.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 4.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 13,
+    "name": "Cat6 cable (5 m)",
+    "default_code": "IT-CAT6-5",
+    "barcode": "6291003000103",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 7.5,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 0.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 14,
+    "name": "Network switch 8 ports",
+    "default_code": "IT-SW-8",
+    "barcode": "6291003000110",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 49.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 0.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 15,
+    "name": "CCTV dome camera 4 MP",
+    "default_code": "SC-CAM-4",
+    "barcode": "6291003000127",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 89.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 0.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 16,
+    "name": "Water heater element 3 kW",
+    "default_code": "PL-WHE-3",
+    "barcode": "6291003000134",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 27.0,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 0.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   },
+   {
+    "id": 17,
+    "name": "Silicone sealant",
+    "default_code": "GN-SIL",
+    "barcode": "6291003000141",
+    "uom": "Units",
+    "uom_id": 1,
+    "price": 6.5,
+    "category": "",
+    "image_url": "",
+    "billable_default": true,
+    "tracking": "none",
+    "van_qty": 6.0,
+    "updated_at": "2026-10-25T20:16:55Z"
+   }
+  ],
+  "total": 17,
+  "deleted_ids": [],
+  "cursor": "2026-10-25T20:17:36Z",
+  "server_time": "2026-10-25T20:17:36Z"
+ }
+}

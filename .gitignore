@@ -1,0 +1,10 @@
+.dart_tool/
+build/
+.flutter-plugins*
+*.iml
+.idea/
+Pods/
+android/key.properties
+*.jks
+*.keystore
+.DS_Store
